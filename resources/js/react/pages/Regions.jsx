@@ -116,10 +116,10 @@ function Regions() {
         <div className="regions-container">
             <div className="regions-header">
                 <h2>
-                    <i className="fas fa-map-marked-alt"></i> Master Data Regions
+                    <i className="fas fa-map-marked-alt"></i> Master Data Wilayah
                 </h2>
                 <button className="btn-add" onClick={handleAdd}>
-                    <i className="fas fa-plus"></i> Tambah Region
+                    <i className="fas fa-plus"></i> Tambah Wilayah
                 </button>
             </div>
 
@@ -217,7 +217,7 @@ function Regions() {
                     <div className="modal-content" onClick={(e) => e.stopPropagation()}>
                         <div className="modal-header">
                             <h3>
-                                {editMode ? 'Edit Region' : 'Tambah Region Baru'}
+                                {editMode ? 'Edit Wilayah' : 'Tambah Wilayah Baru'}
                             </h3>
                             <button className="modal-close" onClick={() => setShowModal(false)}>
                                 <i className="fas fa-times"></i>

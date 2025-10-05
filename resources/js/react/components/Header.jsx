@@ -60,19 +60,7 @@ function Header({ toggleSidebar, sidebarOpen }) {
                     gap: 'clamp(6px, 1.5vw, 10px)',
                     flexShrink: 0
                 }}>
-                    <img 
-                        src="https://via.placeholder.com/40" 
-                        alt="User" 
-                        className="avatar" 
-                        style={{
-                            width: 'clamp(32px, 5vw, 40px)',
-                            height: 'clamp(32px, 5vw, 40px)',
-                            borderRadius: '50%',
-                            objectFit: 'cover',
-                            border: '2px solid #e2e8f0',
-                            flexShrink: 0
-                        }}
-                    />
+                    
                     <span className="user-name" style={{
                         fontSize: 'clamp(12px, 2vw, 14px)',
                         fontWeight: '500',

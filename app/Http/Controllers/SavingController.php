@@ -52,7 +52,6 @@ class SavingController extends Controller
             'account_number' => 'required|string|max:50|unique:savings',
             'category' => 'required|in:Tabungan Reguler,Tabungan Berjangka,Tabungan Premium',
             'balance' => 'required|numeric|min:0',
-            'interest_rate' => 'required|numeric|min:0|max:100',
             'opening_date' => 'required|date',
             'status' => 'required|in:active,dormant,closed',
         ]);
@@ -94,7 +93,6 @@ class SavingController extends Controller
             'account_number' => 'required|string|max:50|unique:savings,account_number,' . $id,
             'category' => 'required|in:Tabungan Reguler,Tabungan Berjangka,Tabungan Premium',
             'balance' => 'required|numeric|min:0',
-            'interest_rate' => 'required|numeric|min:0|max:100',
             'opening_date' => 'required|date',
             'status' => 'required|in:active,dormant,closed',
         ]);

@@ -13,7 +13,6 @@ function Savings() {
         account_number: '',
         category: 'Tabungan Reguler',
         balance: '',
-        interest_rate: '',
         opening_date: '',
         status: 'active'
     });
@@ -95,7 +94,6 @@ function Savings() {
             account_number: saving.account_number,
             category: saving.category,
             balance: saving.balance,
-            interest_rate: saving.interest_rate,
             opening_date: saving.opening_date,
             status: saving.status
         });
@@ -127,7 +125,6 @@ function Savings() {
             account_number: '', 
             category: 'Tabungan Reguler', 
             balance: '', 
-            interest_rate: '', 
             opening_date: '', 
             status: 'active' 
         });
@@ -151,10 +148,10 @@ function Savings() {
         <div className="regions-container">
             <div className="regions-header">
                 <h2>
-                    <i className="fas fa-piggy-bank"></i> Master Data Savings
+                    <i className="fas fa-piggy-bank"></i> Master Data Tabungan
                 </h2>
                 <button className="btn-add" onClick={handleAdd}>
-                    <i className="fas fa-plus"></i> Tambah Saving
+                    <i className="fas fa-plus"></i> Tambah Tabungan
                 </button>
             </div>
 
@@ -162,24 +159,23 @@ function Savings() {
                 <div className="loading">Loading...</div>
             ) : (
                 <>
-                    <div className="regions-table">
-                        <table>
+                    <div className="regions-table" style={{ overflowX: 'auto', width: '100%' }}>
+                        <table style={{ minWidth: '1700px', width: '100%' }}>
                             <thead>
                                 <tr>
-                                    <th width="3%">No</th>
-                                    <th width="10%">Account Number</th>
-                                    <th width="12%">Customer</th>
-                                    <th width="8%">Category</th>
-                                    <th width="10%">Balance</th>
-                                    <th width="7%">Interest</th>
-                                    <th width="8%">Opening Date</th>
-                                    <th width="7%">Status</th>
-                                    <th width="8%">Officer</th>
-                                    <th width="8%">Branch</th>
-                                    <th width="8%">Main Branch</th>
-                                    <th width="6%">Region</th>
-                                    <th width="5%">Trx</th>
-                                    <th width="5%">Aksi</th>
+                                    <th style={{ minWidth: '50px' }}>No</th>
+                                    <th style={{ minWidth: '140px' }}>Account Number</th>
+                                    <th style={{ minWidth: '150px' }}>Customer</th>
+                                    <th style={{ minWidth: '130px' }}>Category</th>
+                                    <th style={{ minWidth: '130px' }}>Balance</th>
+                                    <th style={{ minWidth: '120px' }}>Opening Date</th>
+                                    <th style={{ minWidth: '100px' }}>Status</th>
+                                    <th style={{ minWidth: '110px' }}>Officer</th>
+                                    <th style={{ minWidth: '110px' }}>Branch</th>
+                                    <th style={{ minWidth: '130px' }}>Main Branch</th>
+                                    <th style={{ minWidth: '100px' }}>Region</th>
+                                    <th style={{ minWidth: '70px' }}>Trx</th>
+                                    <th style={{ minWidth: '100px' }}>Aksi</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -206,11 +202,6 @@ function Savings() {
                                             </td>
                                             <td style={{textAlign: 'right'}}>
                                                 <strong>{formatCurrency(saving.balance)}</strong>
-                                            </td>
-                                            <td className="text-center">
-                                                <span className="badge" style={{backgroundColor: '#27ae60', color: 'white'}}>
-                                                    {saving.interest_rate}%
-                                                </span>
                                             </td>
                                             <td>{new Date(saving.opening_date).toLocaleDateString('id-ID')}</td>
                                             <td>
@@ -265,7 +256,7 @@ function Savings() {
                                     ))
                                 ) : (
                                     <tr>
-                                        <td colSpan="14" className="text-center">
+                                        <td colSpan="13" className="text-center">
                                             Tidak ada data saving
                                         </td>
                                     </tr>
@@ -310,7 +301,7 @@ function Savings() {
                     <div className="modal-content" onClick={(e) => e.stopPropagation()}>
                         <div className="modal-header">
                             <h3>
-                                {editMode ? 'Edit Saving' : 'Tambah Saving Baru'}
+                                {editMode ? 'Edit Tabungan' : 'Tambah Tabungan Baru'}
                             </h3>
                             <button className="modal-close" onClick={() => setShowModal(false)}>
                                 <i className="fas fa-times"></i>
@@ -384,24 +375,6 @@ function Savings() {
                                 />
                                 {errors.balance && (
                                     <span className="error-message">{errors.balance[0]}</span>
-                                )}
-                            </div>
-
-                            <div className="form-group">
-                                <label>Interest Rate (%) <span className="required">*</span></label>
-                                <input
-                                    type="number"
-                                    name="interest_rate"
-                                    value={formData.interest_rate}
-                                    onChange={handleInputChange}
-                                    placeholder="Contoh: 5.5"
-                                    step="0.01"
-                                    min="0"
-                                    max="100"
-                                    className={errors.interest_rate ? 'error' : ''}
-                                />
-                                {errors.interest_rate && (
-                                    <span className="error-message">{errors.interest_rate[0]}</span>
                                 )}
                             </div>
 

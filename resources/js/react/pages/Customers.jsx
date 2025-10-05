@@ -146,10 +146,10 @@ function Customers() {
         <div className="regions-container">
             <div className="regions-header">
                 <h2>
-                    <i className="fas fa-users"></i> Master Data Customers
+                    <i className="fas fa-users"></i> Master Data Nasabah
                 </h2>
                 <button className="btn-add" onClick={handleAdd}>
-                    <i className="fas fa-plus"></i> Tambah Customer
+                    <i className="fas fa-plus"></i> Tambah Nasabah
                 </button>
             </div>
 
@@ -157,22 +157,22 @@ function Customers() {
                 <div className="loading">Loading...</div>
             ) : (
                 <>
-                    <div className="regions-table">
-                        <table>
+                    <div className="regions-table" style={{ overflowX: 'auto', width: '100%' }}>
+                        <table style={{ minWidth: '1600px', width: '100%' }}>
                             <thead>
                                 <tr>
-                                    <th width="3%">No</th>
-                                    <th width="10%">Customer ID</th>
-                                    <th width="15%">Nama Customer</th>
-                                    <th width="12%">Email</th>
-                                    <th width="10%">Phone</th>
-                                    <th width="8%">Type</th>
-                                    <th width="10%">Officer</th>
-                                    <th width="10%">Branch</th>
-                                    <th width="10%">Main Branch</th>
-                                    <th width="7%">Region</th>
-                                    <th width="5%">Savings</th>
-                                    <th width="5%">Aksi</th>
+                                    <th style={{ minWidth: '50px' }}>No</th>
+                                    <th style={{ minWidth: '130px' }}>Customer ID</th>
+                                    <th style={{ minWidth: '180px' }}>Nama Customer</th>
+                                    <th style={{ minWidth: '150px' }}>Email</th>
+                                    <th style={{ minWidth: '130px' }}>Phone</th>
+                                    <th style={{ minWidth: '100px' }}>Type</th>
+                                    <th style={{ minWidth: '120px' }}>Officer</th>
+                                    <th style={{ minWidth: '120px' }}>Branch</th>
+                                    <th style={{ minWidth: '130px' }}>Main Branch</th>
+                                    <th style={{ minWidth: '100px' }}>Region</th>
+                                    <th style={{ minWidth: '80px' }}>Savings</th>
+                                    <th style={{ minWidth: '100px' }}>Aksi</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -279,7 +279,7 @@ function Customers() {
                     <div className="modal-content" onClick={(e) => e.stopPropagation()}>
                         <div className="modal-header">
                             <h3>
-                                {editMode ? 'Edit Customer' : 'Tambah Customer Baru'}
+                                {editMode ? 'Edit Nasabah' : 'Tambah Nasabah Baru'}
                             </h3>
                             <button className="modal-close" onClick={() => setShowModal(false)}>
                                 <i className="fas fa-times"></i>

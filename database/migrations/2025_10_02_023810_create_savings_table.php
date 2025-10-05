@@ -17,7 +17,6 @@ return new class extends Migration
             $table->string('account_number')->unique();
             $table->enum('category', ['Tabungan Reguler', 'Tabungan Berjangka', 'Tabungan Premium']);
             $table->decimal('balance', 15, 2)->default(0);
-            $table->decimal('interest_rate', 5, 2)->default(0);
             $table->date('opening_date');
             $table->enum('status', ['active', 'dormant', 'closed'])->default('active');
             $table->timestamps();

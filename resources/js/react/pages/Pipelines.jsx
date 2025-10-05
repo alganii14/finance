@@ -219,23 +219,23 @@ function Pipelines() {
                 <div className="loading">Loading...</div>
             ) : (
                 <>
-                    <div className="regions-table">
-                        <table>
+                    <div className="regions-table" style={{ overflowX: 'auto', width: '100%' }}>
+                        <table style={{ minWidth: '1800px', width: '100%' }}>
                             <thead>
                                 <tr>
-                                    <th width="3%">No</th>
-                                    <th width="10%">Customer</th>
-                                    <th width="8%">Officer</th>
-                                    <th width="12%">Product</th>
-                                    <th width="10%">Est. Value</th>
-                                    <th width="8%">Stage</th>
-                                    <th width="6%">Probability</th>
-                                    <th width="8%">Expected Close</th>
-                                    <th width="7%">Branch</th>
-                                    <th width="8%">Main Branch</th>
-                                    <th width="6%">Region</th>
-                                    <th width="10%">Notes</th>
-                                    <th width="5%">Aksi</th>
+                                    <th style={{ minWidth: '50px' }}>No</th>
+                                    <th style={{ minWidth: '150px' }}>Customer</th>
+                                    <th style={{ minWidth: '120px' }}>Officer</th>
+                                    <th style={{ minWidth: '150px' }}>Product</th>
+                                    <th style={{ minWidth: '130px' }}>Est. Value</th>
+                                    <th style={{ minWidth: '120px' }}>Stage</th>
+                                    <th style={{ minWidth: '100px' }}>Probability</th>
+                                    <th style={{ minWidth: '120px' }}>Expected Close</th>
+                                    <th style={{ minWidth: '110px' }}>Branch</th>
+                                    <th style={{ minWidth: '130px' }}>Main Branch</th>
+                                    <th style={{ minWidth: '100px' }}>Region</th>
+                                    <th style={{ minWidth: '150px' }}>Notes</th>
+                                    <th style={{ minWidth: '100px' }}>Aksi</th>
                                 </tr>
                             </thead>
                             <tbody>

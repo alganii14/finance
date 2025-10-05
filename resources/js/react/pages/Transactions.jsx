@@ -231,10 +231,10 @@ function Transactions() {
         <div className="regions-container">
             <div className="regions-header">
                 <h2>
-                    <i className="fas fa-exchange-alt"></i> Master Data Transactions
+                    <i className="fas fa-exchange-alt"></i> Master Data Transaksi
                 </h2>
                 <button className="btn-add" onClick={handleAdd}>
-                    <i className="fas fa-plus"></i> Tambah Transaction
+                    <i className="fas fa-plus"></i> Tambah Transaksi
                 </button>
             </div>
 
@@ -242,24 +242,24 @@ function Transactions() {
                 <div className="loading">Loading...</div>
             ) : (
                 <>
-                    <div className="regions-table">
-                        <table>
+                    <div className="regions-table" style={{ overflowX: 'auto', width: '100%' }}>
+                        <table style={{ minWidth: '1800px', width: '100%' }}>
                             <thead>
                                 <tr>
-                                    <th width="3%">No</th>
-                                    <th width="8%">Transaction Code</th>
-                                    <th width="10%">Date</th>
-                                    <th width="6%">Type</th>
-                                    <th width="9%">Amount</th>
-                                    <th width="9%">Balance Before</th>
-                                    <th width="9%">Balance After</th>
-                                    <th width="10%">Account Number</th>
-                                    <th width="10%">Customer</th>
-                                    <th width="7%">Officer</th>
-                                    <th width="7%">Branch</th>
-                                    <th width="7%">Main Branch</th>
-                                    <th width="5%">Region</th>
-                                    <th width="5%">Aksi</th>
+                                    <th style={{ minWidth: '50px' }}>No</th>
+                                    <th style={{ minWidth: '140px' }}>Transaction Code</th>
+                                    <th style={{ minWidth: '140px' }}>Date</th>
+                                    <th style={{ minWidth: '100px' }}>Type</th>
+                                    <th style={{ minWidth: '130px' }}>Amount</th>
+                                    <th style={{ minWidth: '130px' }}>Balance Before</th>
+                                    <th style={{ minWidth: '130px' }}>Balance After</th>
+                                    <th style={{ minWidth: '140px' }}>Account Number</th>
+                                    <th style={{ minWidth: '130px' }}>Customer</th>
+                                    <th style={{ minWidth: '110px' }}>Officer</th>
+                                    <th style={{ minWidth: '110px' }}>Branch</th>
+                                    <th style={{ minWidth: '130px' }}>Main Branch</th>
+                                    <th style={{ minWidth: '100px' }}>Region</th>
+                                    <th style={{ minWidth: '100px' }}>Aksi</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -387,7 +387,7 @@ function Transactions() {
                     <div className="modal-content" onClick={(e) => e.stopPropagation()}>
                         <div className="modal-header">
                             <h3>
-                                {editMode ? 'Edit Transaction' : 'Tambah Transaction Baru'}
+                                {editMode ? 'Edit Transaksi' : 'Tambah Transaksi Baru'}
                             </h3>
                             <button className="modal-close" onClick={() => setShowModal(false)}>
                                 <i className="fas fa-times"></i>

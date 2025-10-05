@@ -131,10 +131,10 @@ function Branches() {
         <div className="regions-container">
             <div className="regions-header">
                 <h2>
-                    <i className="fas fa-store"></i> Master Data Branches
+                    <i className="fas fa-store"></i> Master Data Cabang
                 </h2>
                 <button className="btn-add" onClick={handleAdd}>
-                    <i className="fas fa-plus"></i> Tambah Branch
+                    <i className="fas fa-plus"></i> Tambah Cabang
                 </button>
             </div>
 
@@ -246,7 +246,7 @@ function Branches() {
                     <div className="modal-content" onClick={(e) => e.stopPropagation()}>
                         <div className="modal-header">
                             <h3>
-                                {editMode ? 'Edit Branch' : 'Tambah Branch Baru'}
+                                {editMode ? 'Edit Cabang' : 'Tambah Cabang Baru'}
                             </h3>
                             <button className="modal-close" onClick={() => setShowModal(false)}>
                                 <i className="fas fa-times"></i>

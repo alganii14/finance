@@ -59,13 +59,7 @@ function HighlightCards({ data, selectedMonth }) {
             gradient: 'linear-gradient(135deg, #30cfd0 0%, #330867 100%)',
             subtitle: 'Sedang berjalan'
         },
-        {
-            title: 'Pipeline Berhasil',
-            value: formatNumber(data.won_pipelines || 0),
-            icon: '✅',
-            gradient: 'linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)',
-            subtitle: 'Deal tertutup'
-        },
+        
         {
             title: 'Nilai Pipeline',
             value: 'Rp ' + formatNumber(data.pipeline_value || 0),

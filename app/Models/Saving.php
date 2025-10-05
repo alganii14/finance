@@ -13,14 +13,12 @@ class Saving extends Model
         'account_number',
         'category',
         'balance',
-        'interest_rate',
         'opening_date',
         'status',
     ];
 
     protected $casts = [
         'balance' => 'decimal:2',
-        'interest_rate' => 'decimal:2',
         'opening_date' => 'date',
     ];
 
